@@ -617,10 +617,11 @@ export default function Home() {
       // safe fallback
     }
 
-    const dismissed = sessionStorage.getItem("noticeDismissed");
-    if (!dismissed) {
-      setShowNotice(true);
-    }
+    // Pop-up Pengumuman / Notice saat pertama kali dibuka (Uncomment jika ingin diaktifkan kembali)
+    // const dismissed = sessionStorage.getItem("noticeDismissed");
+    // if (!dismissed) {
+    //   setShowNotice(true);
+    // }
 
     const handleScroll = () => {
       const totalScroll = document.documentElement.scrollHeight - window.innerHeight;
@@ -741,7 +742,8 @@ export default function Home() {
         ↑
       </button>
 
-      {/* Pop Up Pengumuman */}
+      {/* Pop Up Pengumuman / Notice Modal (Uncomment untuk mengaktifkan kembali) */}
+      {/*
       {showNotice && (
         <div className="modal-backdrop" onClick={closeNotice} role="dialog" aria-modal="true">
           <div className="modal-card" onClick={(e) => e.stopPropagation()}>
@@ -756,6 +758,7 @@ export default function Home() {
           </div>
         </div>
       )}
+      */}
 
       {/* Detail Project Modal */}
       {activeModalProject && (
