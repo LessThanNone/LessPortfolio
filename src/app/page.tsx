@@ -21,122 +21,500 @@ interface ProjectItem {
   reportUrl?: string;
 }
 
-const projects: ProjectItem[] = [
-  {
-    num: "01",
-    category: "web",
-    meta: "Full-Stack MERN · 2026",
-    title: "StayRent — Property Rental Web Application",
-    desc: "Platform persewaan properti berbasis MERN stack dengan autentikasi berbasis peran (penyewa, pemilik, admin), pencarian & filter properti, manajemen booking, dan kontak WhatsApp langsung.",
-    fullDesc:
-      "Platform web full-stack terintegrasi berbasis MERN stack (MongoDB, Express, React, Node.js) yang menghubungkan penyewa, pemilik properti, dan administrator dalam satu ekosistem persewaan hunian.",
-    problem:
-      "Pencarian hunian sewa secara konvensional kerap memakan waktu karena informasi properti yang tersebar, kurang transparan, dan bergantung pada perantara berbiaya tinggi. Di sisi lain, pemilik properti kesulitan mengelola daftar hunian, memantau ketersediaan, serta mencatat pemesanan secara terpusat dan akurat.",
-    solution:
-      "Membangun platform terpusat dengan autentikasi JWT multi-role (penyewa, pemilik, admin) yang dilengkapi pencarian serta filter lokasi, harga, dan fasilitas. Sistem ini juga menyediakan manajemen listing dan reservasi, unggah foto properti, wishlist, ulasan, serta kontak langsung ke pemilik via WhatsApp tanpa perantara.",
-    tags: ["React", "Node.js", "Express.js", "MongoDB", "Tailwind CSS", "JWT"],
-    link: "https://github.com/LessThanNone/StayRent",
-    demoUrl: "https://youtu.be/eySfyn-7pJc?si=wC-N2kz-Ij0nLvVj",
-  },
-  {
-    num: "02",
-    category: "web",
-    meta: "Software Development As Front End · 2026",
-    title: "ALTAR - App For Teaching Assistant",
-    desc: "Mengembangkan portal operasional asisten dosen berbasis PWA menggunakan Next.js, TypeScript, dan Tailwind CSS dengan fitur OAuth, QR check-in presensi, jadwal mengajar, dan pengajuan KP.",
-    fullDesc:
-      "Aplikasi portal operasional asisten dosen Universitas Tarumanagara berbasis Progressive Web App (PWA) menggunakan Next.js, TypeScript, dan Tailwind CSS untuk memusatkan administrasi serta aktivitas mengajar.",
-    problem:
-      "Sebelumnya, koordinasi asisten dosen, mulai dari absensi, pengecekan jadwal, ketersediaan ruangan kosong, hingga pengajuan kelas pengganti (KP), menumpuk dalam satu grup WhatsApp. Informasi yang bercampur dan akses yang kurang praktis saat berpindah kelas membuat data penting sulit dilacak dan rawan terlewat.",
-    solution:
-      "Membangun aplikasi web responsif berbasis PWA yang dapat dipasang langsung di perangkat mobile untuk akses cepat di kelas. Sistem ini terintegrasi dengan autentikasi Google OAuth, proteksi rute middleware, QR check-in presensi real-time, pemantauan jadwal serta ruangan kosong, dan pengajuan KP.",
-    tags: ["Next.js", "TypeScript", "Tailwind CSS", "PWA", "OAuth"],
-    link: "https://github.com/KamingLo/altar-frontend",
-    demoUrl: "https://drive.google.com/file/d/1R6YssACYFXfmvHnww3DrAMFHGXfhFJgR/view?usp=sharing",
-  },
-  {
-    num: "03",
-    category: "web",
-    meta: "Front-End Programming · 2025",
-    title: "Trainity - Digital Learning Platform",
-    desc: "Membangun platform pembelajaran berbasis Next.js dan TypeScript yang mencakup autentikasi, katalog dan pembelian kelas, pelacakan progres, sertifikat PDF otomatis, serta panel admin materi.",
-    fullDesc:
-      "Platform pembelajaran digital berbasis Next.js dan TypeScript yang mengintegrasikan area belajar pengguna, manajemen kursus admin, autentikasi, serta penerbitan sertifikat otomatis.",
-    problem:
-      "Proses pembelajaran daring sering kali terhambat ketika katalog kursus, transaksi kelas, pemantauan progres belajar, dan penerbitan sertifikat dikelola secara terpisah. Di sisi lain, pengelola materi membutuhkan panel terpusat untuk mengatur konten dan pengguna tanpa alur manual yang rumit.",
-    solution:
-      "Membangun platform terintegrasi menggunakan Next.js, TypeScript, NextAuth, dan MongoDB yang mencakup autentikasi pengguna, katalog serta pembelian kelas, pelacakan progres belajar, dan panel admin materi. Sistem ini juga dilengkapi notifikasi email serta pembuatan sertifikat PDF secara otomatis.",
-    tags: ["Next.js", "React", "TypeScript", "MongoDB", "NextAuth", "CSS Modules"],
-    link: "https://github.com/KamingLo/TrainityNext",
-    demoUrl: "https://youtu.be/v_6A5_IvTBU?si=7HTsFuWUbFEuDnBP",
-  },
-  {
-    num: "04",
-    category: "web",
-    meta: "Back-End Programming · 2024",
-    title: "iClick - Click Speed Test Game",
-    desc: "Game uji kecepatan klik berbasis web menggunakan Node.js, Express.js, MongoDB, dan WebSocket dengan mode klik mouse atau spasi, papan peringkat, sistem pertemanan, serta fitur chat real-time.",
-    fullDesc:
-      "Proyek pengembangan web back-end pertama yang menghadirkan permainan uji kecepatan klik interaktif berbasis Node.js, Express.js, MongoDB, dan WebSocket dengan dukungan mode tamu maupun akun terdaftar.",
-    problem:
-      "Permainan uji kecepatan klik di browser umumnya bersifat statis dan solo tanpa penyimpanan skor permanen maupun interaksi antarpemain. Dari sisi teknis, dibutuhkan arsitektur back-end yang mampu mengelola sesi akun, papan peringkat, serta pertukaran pesan secara real-time dalam satu aplikasi web.",
-    solution:
-      "Membangun aplikasi web dengan Express.js, MongoDB, dan WebSocket yang menyediakan mode klik mouse serta spasi dalam pilihan durasi 5, 10, dan 15 detik. Dilengkapi autentikasi akun untuk menyimpan skor ke papan peringkat global, sistem pertemanan, chat privat maupun publik secara real-time, serta efek audio.",
-    tags: ["Node.js", "Express.js", "MongoDB", "WebSocket", "EJS", "JavaScript"],
-    link: "https://github.com/KamingLo/iClick",
-    demoUrl: "https://youtu.be/Cf8Y80dZcJo?si=lO1v1NChzOVsbwZ0",
-  },
-  {
-    num: "05",
-    category: "mobile",
-    meta: "Mobile Programming · 2025",
-    title: "Learra - Mobile Insurance Application",
-    desc: "Mengembangkan aplikasi asuransi berbasis Flutter yang terhubung dengan backend Express.js dan MongoDB untuk pembelian polis, pengecekan status polis, pembayaran premi, serta pengajuan dan pemantauan klaim.",
-    fullDesc:
-      "Aplikasi mobile cross-platform berbasis Flutter dan Dart yang terhubung dengan backend Express.js dan MongoDB untuk memudahkan pengelolaan layanan asuransi secara mandiri.",
-    problem:
-      "Pengelolaan layanan asuransi secara konvensional sering kali menyulitkan nasabah karena proses pembelian polis, pengecekan status pertanggungan, hingga pengajuan klaim yang memerlukan prosedur panjang dan berkas fisik. Selain itu, pengguna kerap kesulitan memantau perkembangan status klaim secara transparan.",
-    solution:
-      "Membangun aplikasi mobile yang menyatukan seluruh layanan asuransi dalam satu alur praktis, mulai dari pemilihan dan pembelian polis, pengecekan detail status polis, hingga pembayaran premi secara aman. Pengguna juga dapat mengajukan klaim dengan mengunggah dokumen langsung dari ponsel serta memantau progresnya.",
-    tags: ["Flutter", "Dart", "Express.js", "MongoDB", "REST API"],
-    link: "https://github.com/kaminglo/learra",
-    demoUrl: "https://youtu.be/BrQjxDMiyUM?si=FfNFlrkYqdE4SUhN",
-  },
-  {
-    num: "06",
-    category: "data",
-    meta: "Data Mining · 2026",
-    title: "Pemodelan Prediksi Kepuasan Kerja Karyawan",
-    desc: "Membangun model prediktif tingkat kepuasan kerja karyawan pada divisi sales, technical, dan support menggunakan Gradient Boosting Regression serta smoothed bootstrap oversampling, lengkap dengan evaluasi MAE, RMSE, R-Squared, dan feature importance.",
-    fullDesc:
-      "Penelitian pemodelan data mining menggunakan MATLAB untuk memprediksi tingkat kepuasan kerja karyawan (satisfaction level) pada divisi sales, technical, dan support sebagai upaya menekan risiko employee attrition.",
-    problem:
-      "Penurunan kepuasan kerja memicu tingginya employee attrition yang merugikan operasional perusahaan, sementara evaluasi lewat survei berkala kurang memberikan gambaran yang objektif. Secara teknis, ketidakseimbangan distribusi data antardivisi juga berisiko membuat model prediktif menjadi bias terhadap kelompok mayoritas.",
-    solution:
-      "Menerapkan encoding fitur kategorik dan teknik smoothed bootstrap oversampling untuk menyeimbangkan data latih secara natural, lalu melatih model Gradient Boosting Regression terpisah pada divisi sales, technical, dan support. Performa model dievaluasi melalui MAE, RMSE, dan R-Squared disertai pemetaan feature importance tiap divisi.",
-    tags: ["MATLAB", "Gradient Boosting", "Bootstrap Oversampling", "Feature Importance"],
-    reportUrl: "Laporan UAS Data Mining Gradient Boosting Regression.pdf",
-  },
-];
+const projectsData: Record<"id" | "en", ProjectItem[]> = {
+  id: [
+    {
+      num: "01",
+      category: "web",
+      meta: "Full-Stack MERN · 2026",
+      title: "StayRent — Property Rental Web Application",
+      desc: "Platform persewaan properti berbasis MERN stack dengan autentikasi berbasis peran (penyewa, pemilik, admin), pencarian & filter properti, manajemen booking, dan kontak WhatsApp langsung.",
+      fullDesc:
+        "Platform web full-stack terintegrasi berbasis MERN stack (MongoDB, Express, React, Node.js) yang menghubungkan penyewa, pemilik properti, dan administrator dalam satu ekosistem persewaan hunian.",
+      problem:
+        "Pencarian hunian sewa secara konvensional kerap memakan waktu karena informasi properti yang tersebar, kurang transparan, dan bergantung pada perantara berbiaya tinggi. Di sisi lain, pemilik properti kesulitan mengelola daftar hunian, memantau ketersediaan, serta mencatat pemesanan secara terpusat dan akurat.",
+      solution:
+        "Membangun platform terpusat dengan autentikasi JWT multi-role (penyewa, pemilik, admin) yang dilengkapi pencarian serta filter lokasi, harga, dan fasilitas. Sistem ini juga menyediakan manajemen listing dan reservasi, unggah foto properti, wishlist, ulasan, serta kontak langsung ke pemilik via WhatsApp tanpa perantara.",
+      tags: ["React", "Node.js", "Express.js", "MongoDB", "Tailwind CSS", "JWT"],
+      link: "https://github.com/LessThanNone/StayRent",
+      demoUrl: "https://youtu.be/eySfyn-7pJc?si=wC-N2kz-Ij0nLvVj",
+    },
+    {
+      num: "02",
+      category: "web",
+      meta: "Software Development As Front End · 2026",
+      title: "ALTAR - App For Teaching Assistant",
+      desc: "Mengembangkan portal operasional asisten dosen berbasis PWA menggunakan Next.js, TypeScript, dan Tailwind CSS dengan fitur OAuth, QR check-in presensi, jadwal mengajar, dan pengajuan KP.",
+      fullDesc:
+        "Aplikasi portal operasional asisten dosen Universitas Tarumanagara berbasis Progressive Web App (PWA) menggunakan Next.js, TypeScript, dan Tailwind CSS untuk memusatkan administrasi serta aktivitas mengajar.",
+      problem:
+        "Sebelumnya, koordinasi asisten dosen, mulai dari absensi, pengecekan jadwal, ketersediaan ruangan kosong, hingga pengajuan kelas pengganti (KP), menumpuk dalam satu grup WhatsApp. Informasi yang bercampur dan akses yang kurang praktis saat berpindah kelas membuat data penting sulit dilacak dan rawan terlewat.",
+      solution:
+        "Membangun aplikasi web responsif berbasis PWA yang dapat dipasang langsung di perangkat mobile untuk akses cepat di kelas. Sistem ini terintegrasi dengan autentikasi Google OAuth, proteksi rute middleware, QR check-in presensi real-time, pemantauan jadwal serta ruangan kosong, dan pengajuan KP.",
+      tags: ["Next.js", "TypeScript", "Tailwind CSS", "PWA", "OAuth"],
+      link: "https://github.com/KamingLo/altar-frontend",
+      demoUrl: "https://drive.google.com/file/d/1R6YssACYFXfmvHnww3DrAMFHGXfhFJgR/view?usp=sharing",
+    },
+    {
+      num: "03",
+      category: "web",
+      meta: "Front-End Programming · 2025",
+      title: "Trainity - Digital Learning Platform",
+      desc: "Membangun platform pembelajaran berbasis Next.js dan TypeScript yang mencakup autentikasi, katalog dan pembelian kelas, pelacakan progres, sertifikat PDF otomatis, serta panel admin materi.",
+      fullDesc:
+        "Platform pembelajaran digital berbasis Next.js dan TypeScript yang mengintegrasikan area belajar pengguna, manajemen kursus admin, autentikasi, serta penerbitan sertifikat otomatis.",
+      problem:
+        "Proses pembelajaran daring sering kali terhambat ketika katalog kursus, transaksi kelas, pemantauan progres belajar, dan penerbitan sertifikat dikelola secara terpisah. Di sisi lain, pengelola materi membutuhkan panel terpusat untuk mengatur konten dan pengguna tanpa alur manual yang rumit.",
+      solution:
+        "Membangun platform terintegrasi menggunakan Next.js, TypeScript, NextAuth, dan MongoDB yang mencakup autentikasi pengguna, katalog serta pembelian kelas, pelacakan progres belajar, dan panel admin materi. Sistem ini juga dilengkapi notifikasi email serta pembuatan sertifikat PDF secara otomatis.",
+      tags: ["Next.js", "React", "TypeScript", "MongoDB", "NextAuth", "CSS Modules"],
+      link: "https://github.com/KamingLo/TrainityNext",
+      demoUrl: "https://youtu.be/v_6A5_IvTBU?si=7HTsFuWUbFEuDnBP",
+    },
+    {
+      num: "04",
+      category: "web",
+      meta: "Back-End Programming · 2024",
+      title: "iClick - Click Speed Test Game",
+      desc: "Game uji kecepatan klik berbasis web menggunakan Node.js, Express.js, MongoDB, dan WebSocket dengan mode klik mouse atau spasi, papan peringkat, sistem pertemanan, serta fitur chat real-time.",
+      fullDesc:
+        "Proyek pengembangan web back-end pertama yang menghadirkan permainan uji kecepatan klik interaktif berbasis Node.js, Express.js, MongoDB, dan WebSocket dengan dukungan mode tamu maupun akun terdaftar.",
+      problem:
+        "Permainan uji kecepatan klik di browser umumnya bersifat statis dan solo tanpa penyimpanan skor permanen maupun interaksi antarpemain. Dari sisi teknis, dibutuhkan arsitektur back-end yang mampu mengelola sesi akun, papan peringkat, serta pertukaran pesan secara real-time dalam satu aplikasi web.",
+      solution:
+        "Membangun aplikasi web dengan Express.js, MongoDB, dan WebSocket yang menyediakan mode klik mouse serta spasi dalam pilihan durasi 5, 10, dan 15 detik. Dilengkapi autentikasi akun untuk menyimpan skor ke papan peringkat global, sistem pertemanan, chat privat maupun publik secara real-time, serta efek audio.",
+      tags: ["Node.js", "Express.js", "MongoDB", "WebSocket", "EJS", "JavaScript"],
+      link: "https://github.com/KamingLo/iClick",
+      demoUrl: "https://youtu.be/Cf8Y80dZcJo?si=lO1v1NChzOVsbwZ0",
+    },
+    {
+      num: "05",
+      category: "mobile",
+      meta: "Mobile Programming · 2025",
+      title: "Learra - Mobile Insurance Application",
+      desc: "Mengembangkan aplikasi asuransi berbasis Flutter yang terhubung dengan backend Express.js dan MongoDB untuk pembelian polis, pengecekan status polis, pembayaran premi, serta pengajuan dan pemantauan klaim.",
+      fullDesc:
+        "Aplikasi mobile cross-platform berbasis Flutter dan Dart yang terhubung dengan backend Express.js dan MongoDB untuk memudahkan pengelolaan layanan asuransi secara mandiri.",
+      problem:
+        "Pengelolaan layanan asuransi secara konvensional sering kali menyulitkan nasabah karena proses pembelian polis, pengecekan status pertanggungan, hingga pengajuan klaim yang memerlukan prosedur panjang dan berkas fisik. Selain itu, pengguna kerap kesulitan memantau perkembangan status klaim secara transparan.",
+      solution:
+        "Membangun aplikasi mobile yang menyatukan seluruh layanan asuransi dalam satu alur praktis, mulai dari pemilihan dan pembelian polis, pengecekan detail status polis, hingga pembayaran premi secara aman. Pengguna juga dapat mengajukan klaim dengan mengunggah dokumen langsung dari ponsel serta memantau progresnya.",
+      tags: ["Flutter", "Dart", "Express.js", "MongoDB", "REST API"],
+      link: "https://github.com/kaminglo/learra",
+      demoUrl: "https://youtu.be/BrQjxDMiyUM?si=FfNFlrkYqdE4SUhN",
+    },
+    {
+      num: "06",
+      category: "data",
+      meta: "Data Mining · 2026",
+      title: "Pemodelan Prediksi Kepuasan Kerja Karyawan",
+      desc: "Membangun model prediktif tingkat kepuasan kerja karyawan pada divisi sales, technical, dan support menggunakan Gradient Boosting Regression serta smoothed bootstrap oversampling, lengkap dengan evaluasi MAE, RMSE, R-Squared, dan feature importance.",
+      fullDesc:
+        "Penelitian pemodelan data mining menggunakan MATLAB untuk memprediksi tingkat kepuasan kerja karyawan (satisfaction level) pada divisi sales, technical, dan support sebagai upaya menekan risiko employee attrition.",
+      problem:
+        "Penurunan kepuasan kerja memicu tingginya employee attrition yang merugikan operasional perusahaan, sementara evaluasi lewat survei berkala kurang memberikan gambaran yang objektif. Secara teknis, ketidakseimbangan distribusi data antardivisi juga berisiko membuat model prediktif menjadi bias terhadap kelompok mayoritas.",
+      solution:
+        "Menerapkan encoding fitur kategorik dan teknik smoothed bootstrap oversampling untuk menyeimbangkan data latih secara natural, lalu melatih model Gradient Boosting Regression terpisah pada divisi sales, technical, dan support. Performa model dievaluasi melalui MAE, RMSE, dan R-Squared disertai pemetaan feature importance tiap divisi.",
+      tags: ["MATLAB", "Gradient Boosting", "Bootstrap Oversampling", "Feature Importance"],
+      reportUrl: "Laporan UAS Data Mining Gradient Boosting Regression.pdf",
+    },
+  ],
+  en: [
+    {
+      num: "01",
+      category: "web",
+      meta: "Full-Stack MERN · 2026",
+      title: "StayRent — Property Rental Web Application",
+      desc: "Full-stack property rental platform built with the MERN stack featuring role-based authentication (tenant, owner, admin), property search & filtering, booking management, and direct WhatsApp contact.",
+      fullDesc:
+        "An integrated full-stack web platform built on the MERN stack (MongoDB, Express, React, Node.js) connecting tenants, property owners, and administrators in a unified housing rental ecosystem.",
+      problem:
+        "Traditional rental hunting is often tedious due to fragmented listings, lack of transparency, and expensive broker intermediaries. Meanwhile, property owners struggle to manage housing inventory, track unit availability, and record bookings accurately in a centralized system.",
+      solution:
+        "Developed a centralized platform featuring JWT multi-role authentication (tenant, owner, admin), interactive search and multi-parameter filtering (location, price, amenities). The platform delivers listing and reservation workflows, photo uploads, user wishlists, reviews, and direct WhatsApp chat with owners without broker fees.",
+      tags: ["React", "Node.js", "Express.js", "MongoDB", "Tailwind CSS", "JWT"],
+      link: "https://github.com/LessThanNone/StayRent",
+      demoUrl: "https://youtu.be/eySfyn-7pJc?si=wC-N2kz-Ij0nLvVj",
+    },
+    {
+      num: "02",
+      category: "web",
+      meta: "Software Development As Front End · 2026",
+      title: "ALTAR - App For Teaching Assistant",
+      desc: "Developed an operational portal for teaching assistants as a PWA using Next.js, TypeScript, and Tailwind CSS, featuring Google OAuth, real-time QR attendance check-in, teaching schedules, and replacement class requests.",
+      fullDesc:
+        "A Progressive Web App (PWA) operational portal for Tarumanagara University teaching assistants built with Next.js, TypeScript, and Tailwind CSS to centralize administration and classroom coordination.",
+      problem:
+        "Previously, assistant coordination—from attendance check-ins, schedule lookups, empty classroom availability, to substitute class requests—was cluttered in a single WhatsApp group. Mixed chat threads and cumbersome access between lecture halls led to lost or missed operational data.",
+      solution:
+        "Built an installable responsive PWA for quick access directly on mobile devices in classrooms. Integrated Google OAuth authentication, middleware route guards, real-time QR code attendance scanning, live room/schedule tracking, and automated replacement class submissions.",
+      tags: ["Next.js", "TypeScript", "Tailwind CSS", "PWA", "OAuth"],
+      link: "https://github.com/KamingLo/altar-frontend",
+      demoUrl: "https://drive.google.com/file/d/1R6YssACYFXfmvHnww3DrAMFHGXfhFJgR/view?usp=sharing",
+    },
+    {
+      num: "03",
+      category: "web",
+      meta: "Front-End Programming · 2025",
+      title: "Trainity - Digital Learning Platform",
+      desc: "Engineered an e-learning platform using Next.js and TypeScript featuring authentication, course catalog & checkout, progress tracking, automated PDF certificates, and an administrative CMS panel.",
+      fullDesc:
+        "A digital education platform built with Next.js and TypeScript integrating a learner study area, administrative course management, user authentication, and automated certificate generation.",
+      problem:
+        "Online learning workflows often suffer when course discovery, student enrollments, progress analytics, and certificate issuance are handled in siloed systems. Course managers also needed a single dashboard to manage content without tedious manual steps.",
+      solution:
+        "Engineered a unified platform with Next.js, TypeScript, NextAuth, and MongoDB featuring learner dashboards, interactive video modules, checkout flows, and progress tracking. Added automated PDF certificate generation and transactional email notifications upon module completion.",
+      tags: ["Next.js", "React", "TypeScript", "MongoDB", "NextAuth", "CSS Modules"],
+      link: "https://github.com/KamingLo/TrainityNext",
+      demoUrl: "https://youtu.be/v_6A5_IvTBU?si=7HTsFuWUbFEuDnBP",
+    },
+    {
+      num: "04",
+      category: "web",
+      meta: "Back-End Programming · 2024",
+      title: "iClick - Click Speed Test Game",
+      desc: "Web-based click speed test game built with Node.js, Express.js, MongoDB, and WebSockets featuring mouse/spacebar modes, global leaderboards, friend systems, and real-time multiplayer chat.",
+      fullDesc:
+        "A real-time competitive browser game developed as a foundational back-end project with Node.js, Express.js, MongoDB, and WebSockets, supporting guest and registered account modes.",
+      problem:
+        "Typical browser CPS test tools are static, single-player apps without persistent score tracking or social engagement. The project required a robust back-end architecture capable of managing concurrent user sessions, low-latency score sync, and live chat within one application.",
+      solution:
+        "Implemented an Express.js and WebSocket architecture supporting 5, 10, and 15-second timed intervals with mouse and spacebar inputs. Built JWT user authentication, persistent global rankings, friend lists, private and global live chat rooms, and responsive interactive audio feedback.",
+      tags: ["Node.js", "Express.js", "MongoDB", "WebSocket", "EJS", "JavaScript"],
+      link: "https://github.com/KamingLo/iClick",
+      demoUrl: "https://youtu.be/Cf8Y80dZcJo?si=lO1v1NChzOVsbwZ0",
+    },
+    {
+      num: "05",
+      category: "mobile",
+      meta: "Mobile Programming · 2025",
+      title: "Learra - Mobile Insurance Application",
+      desc: "Developed a Flutter cross-platform mobile insurance app integrated with an Express.js & MongoDB backend for policy discovery, coverage status checks, premium payments, and in-app claim tracking.",
+      fullDesc:
+        "A cross-platform mobile application built with Flutter and Dart connected to an Express.js and MongoDB backend to provide seamless self-service insurance management.",
+      problem:
+        "Conventional insurance services burden customers with cumbersome physical paperwork, opaque policy clauses, and prolonged claim submission steps. Customers also lack clear, transparent visibility into real-time claim evaluation updates.",
+      solution:
+        "Created an intuitive mobile experience streamlining the entire insurance lifecycle: digital policy browsing and onboarding, secure premium payment gateways, and direct document-photo claim filing with live status tracking.",
+      tags: ["Flutter", "Dart", "Express.js", "MongoDB", "REST API"],
+      link: "https://github.com/kaminglo/learra",
+      demoUrl: "https://youtu.be/BrQjxDMiyUM?si=FfNFlrkYqdE4SUhN",
+    },
+    {
+      num: "06",
+      category: "data",
+      meta: "Data Mining · 2026",
+      title: "Employee Job Satisfaction Predictive Modeling",
+      desc: "Constructed predictive models for employee satisfaction across sales, technical, and support departments using Gradient Boosting Regression and smoothed bootstrap oversampling, evaluated via MAE, RMSE, R-Squared, and feature importance.",
+      fullDesc:
+        "A quantitative data mining research study implemented in MATLAB to predict employee job satisfaction across sales, technical, and support divisions to mitigate employee turnover risks.",
+      problem:
+        "Declining employee satisfaction leads to costly attrition that disrupts company operations, while standard periodic surveys fail to reveal objective risk indicators. Imbalanced data distributions across departments also cause single-model predictions to bias heavily toward dominant roles.",
+      solution:
+        "Applied categorical feature encoding and smoothed bootstrap oversampling to rebalance dataset variance naturally. Trained dedicated Gradient Boosting Regression models for each department, evaluating performance via MAE, RMSE, and R-Squared alongside granular feature importance rankings.",
+      tags: ["MATLAB", "Gradient Boosting", "Bootstrap Oversampling", "Feature Importance"],
+      reportUrl: "Laporan UAS Data Mining Gradient Boosting Regression.pdf",
+    },
+  ],
+};
 
-const skills = [
-  {
-    category: "Bahasa Pemrograman",
-    items: ["Python", "SQL (Oracle)", "JavaScript", "TypeScript", "Java", "Dart", "MATLAB"],
+const skillsData: Record<"id" | "en", { category: string; items: string[] }[]> = {
+  id: [
+    {
+      category: "Bahasa Pemrograman",
+      items: ["Python", "SQL (Oracle)", "JavaScript", "TypeScript", "Java", "Dart", "MATLAB"],
+    },
+    {
+      category: "Pengembangan Web & Mobile",
+      items: ["HTML", "CSS", "React", "Next.js", "Flutter", "Tailwind CSS", "Express.js", "MongoDB"],
+    },
+    {
+      category: "Data Science & Basis Data",
+      items: ["Data Preprocessing", "Data Analysis", "Evaluasi Model", "Perancangan ERD", "Normalisasi (3NF)"],
+    },
+    {
+      category: "Sistem & Perangkat Kerja",
+      items: ["Linux (Ubuntu)", "Linux (Red Hat)", "Git", "GitHub", "Langflow", "REST API"],
+    },
+  ],
+  en: [
+    {
+      category: "Programming Languages",
+      items: ["Python", "SQL (Oracle)", "JavaScript", "TypeScript", "Java", "Dart", "MATLAB"],
+    },
+    {
+      category: "Web & Mobile Development",
+      items: ["HTML", "CSS", "React", "Next.js", "Flutter", "Tailwind CSS", "Express.js", "MongoDB"],
+    },
+    {
+      category: "Data Science & Databases",
+      items: ["Data Preprocessing", "Data Analysis", "Model Evaluation", "ERD Design", "3NF Normalization"],
+    },
+    {
+      category: "Systems & Development Tools",
+      items: ["Linux (Ubuntu)", "Linux (Red Hat)", "Git", "GitHub", "Langflow", "REST API"],
+    },
+  ],
+};
+
+const teachingAssistantsData = {
+  id: [
+    {
+      role: "Asisten Dosen: Big Data",
+      period: "Agustus 2026 - Desember 2026",
+      desc: "Membimbing praktikum 27 mahasiswa lintas jurusan dalam pemrosesan dan analisis big data menggunakan Python, mengevaluasi penugasan mingguan, dan memfasilitasi sesi tanya-jawab teknis.",
+    },
+    {
+      role: "Asisten Dosen: Database Systems",
+      period: "Agustus 2026 - Desember 2026",
+      desc: "Mengajar modul praktikum basis data untuk 43 mahasiswa terkait perancangan ERD relasional, implementasi normalisasi 3NF, dan optimasi kueri SQL Oracle.",
+    },
+    {
+      role: "Asisten Dosen: Algebra and Discrete Mathematics",
+      period: "Februari 2026 - Juni 2026",
+      desc: "Membimbing 84 mahasiswa dalam dua kelas praktikum teori vector, logika proposisi, dan aljabar matriks, serta menyusun standardisasi penilaian responsi.",
+    },
+  ],
+  en: [
+    {
+      role: "Teaching Assistant: Big Data",
+      period: "August 2026 - December 2026",
+      desc: "Mentored 27 cross-departmental students in hands-on big data processing and analytical workflows using Python, evaluated weekly lab submissions, and conducted technical consultation sessions.",
+    },
+    {
+      role: "Teaching Assistant: Database Systems",
+      period: "August 2026 - December 2026",
+      desc: "Taught relational database laboratory sessions for 43 students covering ERD conceptual design, 3NF normalization rules, and complex Oracle SQL query optimization.",
+    },
+    {
+      role: "Teaching Assistant: Algebra and Discrete Mathematics",
+      period: "February 2026 - June 2026",
+      desc: "Instructed 84 students across two lab classes covering vector theory, propositional logic, and matrix algebra, while establishing standardized grading rubrics for lab examinations.",
+    },
+  ],
+};
+
+const organizationsData = {
+  id: [
+    {
+      name: "Tarumanagara English Club (TEC)",
+      role: "Anggota UKM · 2024 - Sekarang",
+      items: [
+        "Koordinator Divisi Perlengkapan dan Konsumsi pada National English Competition 2025.",
+        "Anggota Divisi Perlengkapan dan Konsumsi pada kepanitiaan TEC Anniversary dan penyelenggaraan TOEFL Test.",
+      ],
+    },
+    {
+      name: "BEM FTI Universitas Tarumanagara",
+      role: "Kepanitiaan Fakultas · 2025 - 2026",
+      items: [
+        "Anggota Divisi Supply dan Logistics pada penyelenggaraan festival teknologi tahunan I/O Festival 2026.",
+        "Anggota Divisi Perlengkapan dan Konsumsi pada acara penyambutan mahasiswa baru Welcoming Party 2025.",
+      ],
+    },
+  ],
+  en: [
+    {
+      name: "Tarumanagara English Club (TEC)",
+      role: "Student Activity Club Member · 2024 - Present",
+      items: [
+        "Equipment and Logistics Division Coordinator for the National English Competition 2025.",
+        "Logistics Committee Member for TEC Anniversary and institutional TOEFL Test administrations.",
+      ],
+    },
+    {
+      name: "BEM FTI Universitas Tarumanagara",
+      role: "Faculty Committee · 2025 - 2026",
+      items: [
+        "Supply and Logistics Committee Member for the faculty's flagship annual technology festival, I/O Festival 2026.",
+        "Equipment and Logistics Member for the freshmen orientation event, Welcoming Party 2025.",
+      ],
+    },
+  ],
+};
+
+const t = {
+  id: {
+    navItems: [
+      { label: "Beranda", href: "#beranda" },
+      { label: "Proyek", href: "#projects" },
+      { label: "Pengalaman", href: "#experiences" },
+      { label: "Tentang", href: "#about-skills" },
+      { label: "Pendidikan", href: "#education-certs" },
+      { label: "Kontak", href: "#contact" },
+    ],
+    viewCv: "Lihat CV",
+    noticeBadge: "Pemberitahuan",
+    noticeTitle: "Selamat Datang di Portofolio Saya",
+    noticeDesc:
+      "Website portofolio ini sedang dalam tahap pengembangan aktif. Proyek, pembaruan materi, serta tampilan antarmuka akan terus diperbarui secara berkala.",
+    noticeBtn: "Mengerti dan Lanjutkan",
+    scrollHint: "Scroll down untuk melihat",
+    scrollLead:
+      "Memadukan pengembangan teknologi modern dan data untuk menghadirkan solusi digital yang terstruktur, terukur, dan intuitif.",
+    scrollExplore: "Scroll Down Untuk Menjelajahi",
+    heroHeadingPrefix: "Membangun solusi digital yang ",
+    heroHeadingHighlight: "bermakna.",
+    heroLead:
+      "Mahasiswa Teknik Informatika Universitas Tarumanagara yang berpengalaman dalam pengembangan web serta aplikasi mobile, dengan minat kuat di bidang data science. Bertujuan untuk menyatukan data dengan pengalaman pengguna yang nyaman.",
+    heroMetaMajorLabel: "Program Studi",
+    heroMetaMajorValue: "S1 Teknik Informatika",
+    heroMetaUnivLabel: "Kampus",
+    heroMetaUnivValue: "Universitas Tarumanagara",
+    heroMetaGpaLabel: "Indeks Prestasi Kumulatif",
+    heroMetaStatusLabel: "Status Akademik",
+    heroMetaStatusValue: "Semester 5",
+    projectsTitle: "Proyek Pilihan",
+    filterCategories: [
+      ["all", "Semua Kategori"],
+      ["web", "Web Development"],
+      ["mobile", "Mobile App"],
+      ["data", "Data Science"],
+    ] as const,
+    projectCardAction: "Detail Proyek →",
+    modalCloseAria: "Tutup detail proyek",
+    modalProblemTitle: "Masalah & Tantangan",
+    modalSolutionTitle: "Pendekatan & Solusi",
+    modalGithubBtn: "Repositori GitHub",
+    modalDemoBtn: "Demonstrasi YouTube ↗",
+    modalDriveDemoBtn: "Tonton Demo ↗",
+    modalReportBtn: "Cek Dokumen Laporan ↗",
+    certModalCloseAria: "Tutup pratinjau sertifikat",
+    certModalFullImage: "Buka Gambar Penuh ↗",
+    certModalCertIndex: (idx: number, total: number) => `Sertifikat ${idx} dari ${total}`,
+    certModalOpenCert: (idx: number) => `Buka Sertifikat ${idx} ↗`,
+    certModalCloseBtn: "Tutup",
+    certPlaceholderText:
+      "Simpan file gambar sertifikat pada folder public/certificates/ dan isi path-nya pada data certificates.",
+    certCardAction: "Lihat Sertifikat",
+    expTitle: "Pengalaman Kerja & Kepanitiaan",
+    asdosTitle: "Pengalaman Asisten Dosen: Universitas Tarumanagara",
+    orgTitle: "Organisasi & Kepanitiaan",
+    aboutTitle: "Tentang & Keahlian",
+    aboutQuote:
+      "Produk digital yang baik lahir dari bagian yang terstruktur dan antarmuka yang mudah dipahami, dengan fokus utama pada pemecahan masalah nyata.",
+    aboutP1:
+      "Saya Charless, mahasiswa Teknik Informatika yang mengutamakan ketelitian dalam mengolah data maupun membangun aplikasi web dan mobile yang rapi dan fungsional.",
+    aboutP2:
+      "Melalui peran sebagai Asisten Dosen dan pengalaman berorganisasi di kampus, saya terbiasa untuk berkomunikasi efektif dan berkontribusi secara adaptif di berbagai peran tim.",
+    pillar1Title: "Web & Mobile",
+    pillar1Desc: "Next.js, React & Flutter",
+    pillar2Title: "Data & AI",
+    pillar2Desc: "Python, ML & SQL",
+    pillar3Title: "Akademik",
+    pillar3Desc: "Menjadi Asisten Dosen",
+    eduTitle: "Pendidikan & Sertifikasi",
+    eduS1Title: "S1 Teknik Informatika",
+    eduS1Univ: "Universitas Tarumanagara · Jakarta, Indonesia",
+    eduS1GpaLabel: "IPK Kumulatif",
+    eduS1SemLabel: "Semester",
+    eduS1SemValue: "Semester 5",
+    eduS1PeriodLabel: "Masa Studi",
+    eduSmkTitle: "SMK · Multimedia",
+    eduSmkSchool: "SMK Pelita IV · Jakarta, Indonesia",
+    eduSmkGradeLabel: "Nilai Akhir",
+    eduSmkStatusLabel: "Status",
+    eduSmkStatusValue: "Lulus",
+    eduSmkPeriodLabel: "Masa Studi",
+    contactTitle: "Mari Terhubung",
+    contactLead:
+      "Terbuka untuk kesempatan program magang, proyek web maupun mobile, riset, serta kolaborasi bersama.",
+    copyEmailSuccess: "Email Tersalin",
+    copyEmailDefault: "Salin Email",
+    footerRole: "Web, Mobile & Data · Jakarta, Indonesia",
+    footerRights: "© 2026 Charless · Dibuat dengan dedikasi",
   },
-  {
-    category: "Pengembangan Web & Mobile",
-    items: ["HTML", "CSS", "React", "Next.js", "Flutter", "Tailwind CSS", "Express.js", "MongoDB"],
+  en: {
+    navItems: [
+      { label: "Home", href: "#beranda" },
+      { label: "Projects", href: "#projects" },
+      { label: "Experience", href: "#experiences" },
+      { label: "About", href: "#about-skills" },
+      { label: "Education", href: "#education-certs" },
+      { label: "Contact", href: "#contact" },
+    ],
+    viewCv: "View CV",
+    noticeBadge: "Notice",
+    noticeTitle: "Welcome to My Portfolio",
+    noticeDesc:
+      "This portfolio website is currently under active development. Projects, content updates, and interface refinements will continue to be updated periodically.",
+    noticeBtn: "Understand and Continue",
+    scrollHint: "Scroll down to view",
+    scrollLead:
+      "Combining modern engineering and data to deliver structured, measurable, and human-centered digital solutions.",
+    scrollExplore: "Scroll Down To Explore",
+    heroHeadingPrefix: "Building meaningful digital ",
+    heroHeadingHighlight: "solutions.",
+    heroLead:
+      "Informatics undergraduate student at Tarumanagara University with hands-on experience in web and mobile application engineering, and a strong passion for data science. Dedicated to bridging data insights with intuitive, human-centered experiences.",
+    heroMetaMajorLabel: "Major",
+    heroMetaMajorValue: "B.S. in Informatics",
+    heroMetaUnivLabel: "University",
+    heroMetaUnivValue: "Tarumanagara University",
+    heroMetaGpaLabel: "Cumulative GPA",
+    heroMetaStatusLabel: "Academic Standing",
+    heroMetaStatusValue: "5th Semester",
+    projectsTitle: "Featured Projects",
+    filterCategories: [
+      ["all", "All Categories"],
+      ["web", "Web Development"],
+      ["mobile", "Mobile App"],
+      ["data", "Data Science"],
+    ] as const,
+    projectCardAction: "View Details →",
+    modalCloseAria: "Close project details",
+    modalProblemTitle: "Problem & Challenge",
+    modalSolutionTitle: "Approach & Solution",
+    modalGithubBtn: "GitHub Repository",
+    modalDemoBtn: "YouTube Demo ↗",
+    modalDriveDemoBtn: "Watch Demo ↗",
+    modalReportBtn: "View Report Document ↗",
+    certModalCloseAria: "Close certificate preview",
+    certModalFullImage: "Open Full Image ↗",
+    certModalCertIndex: (idx: number, total: number) => `Certificate ${idx} of ${total}`,
+    certModalOpenCert: (idx: number) => `Open Certificate ${idx} ↗`,
+    certModalCloseBtn: "Close",
+    certPlaceholderText:
+      "Store certificate image files in public/certificates/ and configure their paths in the certificates data.",
+    certCardAction: "View Certificate",
+    expTitle: "Work & Organizational Experience",
+    asdosTitle: "Teaching Assistant: Tarumanagara University",
+    orgTitle: "Leadership & Committees",
+    aboutTitle: "About & Skills",
+    aboutQuote:
+      "Quality digital products stem from well-structured logic and intuitive interfaces, driven by a clear focus on solving real-world challenges.",
+    aboutP1:
+      "I am Charless, an Informatics student committed to analytical precision in data and thoughtful engineering in clean, functional web and mobile applications.",
+    aboutP2:
+      "Through my roles as a Teaching Assistant and involvement in university organizations, I have cultivated clear communication and agile collaboration across multidisciplinary teams.",
+    pillar1Title: "Web & Mobile",
+    pillar1Desc: "Next.js, React & Flutter",
+    pillar2Title: "Data & AI",
+    pillar2Desc: "Python, ML & SQL",
+    pillar3Title: "Academic",
+    pillar3Desc: "Teaching Assistant",
+    eduTitle: "Education & Certifications",
+    eduS1Title: "B.S. in Informatics",
+    eduS1Univ: "Tarumanagara University · Jakarta, Indonesia",
+    eduS1GpaLabel: "Cumulative GPA",
+    eduS1SemLabel: "Semester",
+    eduS1SemValue: "5th Semester",
+    eduS1PeriodLabel: "Study Period",
+    eduSmkTitle: "Vocational High School · Multimedia",
+    eduSmkSchool: "Pelita IV Vocational School · Jakarta, Indonesia",
+    eduSmkGradeLabel: "Final Grade",
+    eduSmkStatusLabel: "Status",
+    eduSmkStatusValue: "Graduated",
+    eduSmkPeriodLabel: "Study Period",
+    contactTitle: "Let's Connect",
+    contactLead:
+      "Open for internship opportunities, web and mobile software projects, data research, and collaborative initiatives.",
+    copyEmailSuccess: "Email Copied",
+    copyEmailDefault: "Copy Email",
+    footerRole: "Web, Mobile & Data · Jakarta, Indonesia",
+    footerRights: "© 2026 Charless · Crafted with passion",
   },
-  {
-    category: "Data Science & Basis Data",
-    items: ["Data Preprocessing", "Data Analysis", "Evaluasi Model", "Perancangan ERD", "Normalisasi (3NF)"],
-  },
-  {
-    category: "Sistem & Perangkat Kerja",
-    items: ["Linux (Ubuntu)", "Linux (Red Hat)", "Git", "GitHub", "Langflow", "REST API"],
-  },
-];
+};
 
 interface CertificateItem {
   mark: string;
@@ -216,6 +594,7 @@ function BlueMoonIcon() {
 }
 
 export default function Home() {
+  const [lang, setLang] = useState<"id" | "en">("id");
   const [copied, setCopied] = useState(false);
   const [showNotice, setShowNotice] = useState(false);
   const [activeSection, setActiveSection] = useState("beranda");
@@ -229,6 +608,15 @@ export default function Home() {
   const hasLeftWelcomeRef = useRef(false);
 
   useEffect(() => {
+    try {
+      const savedLang = localStorage.getItem("preferredLang");
+      if (savedLang === "en" || savedLang === "id") {
+        setLang(savedLang);
+      }
+    } catch {
+      // safe fallback
+    }
+
     const dismissed = sessionStorage.getItem("noticeDismissed");
     if (!dismissed) {
       setShowNotice(true);
@@ -306,6 +694,15 @@ export default function Home() {
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [selectedProject, selectedCert, showNotice]);
 
+  const toggleLang = (newLang: "id" | "en") => {
+    setLang(newLang);
+    try {
+      localStorage.setItem("preferredLang", newLang);
+    } catch {
+      // safe fallback
+    }
+  };
+
   const closeNotice = () => {
     setShowNotice(false);
     sessionStorage.setItem("noticeDismissed", "true");
@@ -324,9 +721,13 @@ export default function Home() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
-  const filteredProjects = projects.filter(
+  const currentProjects = projectsData[lang];
+  const filteredProjects = currentProjects.filter(
     (p) => projectCategory === "all" || p.category === projectCategory
   );
+  const activeModalProject = selectedProject
+    ? currentProjects.find((p) => p.num === selectedProject.num) || selectedProject
+    : null;
 
   return (
     <>
@@ -344,14 +745,12 @@ export default function Home() {
       {showNotice && (
         <div className="modal-backdrop" onClick={closeNotice} role="dialog" aria-modal="true">
           <div className="modal-card" onClick={(e) => e.stopPropagation()}>
-            <span className="card-context-badge">Pemberitahuan</span>
-            <h3>Selamat Datang di Portofolio Saya</h3>
-            <p>
-              Website portofolio ini sedang dalam tahap pengembangan aktif. Proyek, pembaruan materi, serta tampilan antarmuka akan terus diperbarui secara berkala.
-            </p>
+            <span className="card-context-badge">{t[lang].noticeBadge}</span>
+            <h3>{t[lang].noticeTitle}</h3>
+            <p>{t[lang].noticeDesc}</p>
             <div style={{ display: "flex", justifyContent: "flex-end" }}>
               <button type="button" className="btn-filled-plum" onClick={closeNotice}>
-                Mengerti dan Lanjutkan
+                {t[lang].noticeBtn}
               </button>
             </div>
           </div>
@@ -359,8 +758,7 @@ export default function Home() {
       )}
 
       {/* Detail Project Modal */}
-      {/* Detail Project Modal */}
-      {selectedProject && (
+      {activeModalProject && (
         <div
           className="detail-modal-backdrop"
           onClick={() => setSelectedProject(null)}
@@ -374,39 +772,39 @@ export default function Home() {
             <button
               className="modal-close-btn"
               onClick={() => setSelectedProject(null)}
-              aria-label="Tutup detail proyek"
+              aria-label={t[lang].modalCloseAria}
             >
               ✕
             </button>
             <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "8px" }}>
-              <span className="project-card-num">{selectedProject.num}</span>
-              <span className="tag-pill">{selectedProject.meta}</span>
+              <span className="project-card-num">{activeModalProject.num}</span>
+              <span className="tag-pill">{activeModalProject.meta}</span>
             </div>
-            <h3>{selectedProject.title}</h3>
-            <p className="project-modal-intro">{selectedProject.fullDesc}</p>
+            <h3>{activeModalProject.title}</h3>
+            <p className="project-modal-intro">{activeModalProject.fullDesc}</p>
 
             <div className="project-ps-grid">
               <div className="project-ps-box problem">
-                <span className="project-ps-label">Masalah yang Diselesaikan</span>
-                <p>{selectedProject.problem}</p>
+                <span className="project-ps-label">{t[lang].modalProblemTitle}</span>
+                <p>{activeModalProject.problem}</p>
               </div>
               <div className="project-ps-box solution">
-                <span className="project-ps-label">Solusi yang Dihasilkan</span>
-                <p>{selectedProject.solution}</p>
+                <span className="project-ps-label">{t[lang].modalSolutionTitle}</span>
+                <p>{activeModalProject.solution}</p>
               </div>
             </div>
 
             <div style={{ display: "flex", flexWrap: "wrap", gap: "6px", marginBottom: "24px" }}>
-              {selectedProject.tags.map((t) => (
-                <span key={t} className="tag-pill">
-                  {t}
+              {activeModalProject.tags.map((tTag) => (
+                <span key={tTag} className="tag-pill">
+                  {tTag}
                 </span>
               ))}
             </div>
             <div className="modal-actions-group">
-              {selectedProject.link && (
+              {activeModalProject.link && (
                 <a
-                  href={selectedProject.link}
+                  href={activeModalProject.link}
                   target="_blank"
                   rel="noreferrer"
                   className="btn-modal-action btn-modal-primary"
@@ -414,12 +812,12 @@ export default function Home() {
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
                   </svg>
-                  <span>Repositori GitHub</span>
+                  <span>{t[lang].modalGithubBtn}</span>
                 </a>
               )}
-              {selectedProject.demoUrl && (
+              {activeModalProject.demoUrl && (
                 <a
-                  href={selectedProject.demoUrl}
+                  href={activeModalProject.demoUrl}
                   target="_blank"
                   rel="noreferrer"
                   className="btn-modal-action btn-modal-secondary"
@@ -427,12 +825,16 @@ export default function Home() {
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
                   </svg>
-                  <span>Demonstrasi Video ↗</span>
+                  <span>
+                    {activeModalProject.demoUrl.includes("drive.google.com")
+                      ? t[lang].modalDriveDemoBtn
+                      : t[lang].modalDemoBtn}
+                  </span>
                 </a>
               )}
-              {selectedProject.reportUrl && (
+              {activeModalProject.reportUrl && (
                 <a
-                  href={selectedProject.reportUrl}
+                  href={activeModalProject.reportUrl}
                   target="_blank"
                   rel="noreferrer"
                   className="btn-modal-action btn-modal-primary"
@@ -444,7 +846,7 @@ export default function Home() {
                     <line x1="16" y1="17" x2="8" y2="17"></line>
                     <polyline points="10 9 9 9 8 9"></polyline>
                   </svg>
-                  <span>Cek Dokumen Laporan ↗</span>
+                  <span>{t[lang].modalReportBtn}</span>
                 </a>
               )}
             </div>
@@ -469,7 +871,7 @@ export default function Home() {
             <button
               className="modal-close-btn"
               onClick={() => setSelectedCert(null)}
-              aria-label="Tutup pratinjau sertifikat"
+              aria-label={t[lang].certModalCloseAria}
             >
               ✕
             </button>
@@ -500,7 +902,7 @@ export default function Home() {
                       />
                       {selectedCert.images!.length > 1 && (
                         <span style={{ fontSize: "12px", opacity: 0.75, textAlign: "center" }}>
-                          Sertifikat {idx + 1} dari {selectedCert.images!.length}
+                          {t[lang].certModalCertIndex(idx + 1, selectedCert.images!.length)}
                         </span>
                       )}
                     </div>
@@ -518,7 +920,7 @@ export default function Home() {
                       Diberikan kepada: <strong>Charless</strong>
                     </span>
                     <span className="cert-placeholder-note">
-                      Simpan file gambar sertifikat pada folder <code>public/certificates/</code> dan isi path-nya pada data <code>certificates</code>.
+                      {t[lang].certPlaceholderText}
                     </span>
                   </div>
                 </div>
@@ -536,8 +938,8 @@ export default function Home() {
                   >
                     <span>
                       {selectedCert.images!.length > 1
-                        ? `Buka Sertifikat ${idx + 1} ↗`
-                        : "Buka Gambar Penuh ↗"}
+                        ? t[lang].certModalOpenCert(idx + 1)
+                        : t[lang].certModalFullImage}
                     </span>
                   </a>
                 ))}
@@ -569,24 +971,35 @@ export default function Home() {
             highlightColor="#480355"
             highlightTextColor="#FAFAFC"
             activeHref={`#${activeSection}`}
-            items={[
-              { label: "Beranda", href: "#beranda" },
-              { label: "Proyek", href: "#projects" },
-              { label: "Pengalaman", href: "#experiences" },
-              { label: "Tentang", href: "#about-skills" },
-              { label: "Pendidikan", href: "#education-certs" },
-              { label: "Kontak", href: "#contact" },
-            ]}
+            items={t[lang].navItems}
           />
 
           <div className="header-cta-wrap">
+            <div className="lang-toggle" role="group" aria-label="Pilih Bahasa / Language Selection">
+              <button
+                type="button"
+                className={`lang-btn ${lang === "id" ? "active" : ""}`}
+                onClick={() => toggleLang("id")}
+                aria-pressed={lang === "id"}
+              >
+                ID
+              </button>
+              <button
+                type="button"
+                className={`lang-btn ${lang === "en" ? "active" : ""}`}
+                onClick={() => toggleLang("en")}
+                aria-pressed={lang === "en"}
+              >
+                EN
+              </button>
+            </div>
             <a
               className="btn-filled-plum header-cta-btn"
               href="/CV Charless.pdf"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Lihat CV
+              {t[lang].viewCv}
             </a>
           </div>
         </div>
@@ -624,7 +1037,7 @@ export default function Home() {
                 textAlign="center"
               />
             }
-            scrollHint="Scroll down untuk melihat"
+            scrollHint={t[lang].scrollHint}
             useWindowScroll
             startWidth={42}
             startHeight={58}
@@ -662,7 +1075,7 @@ export default function Home() {
                   textShadow: "0 2px 14px rgba(0,0,0,0.7)",
                 }}
               >
-                Memadukan pengembangan teknologi modern dan data untuk menghadirkan solusi digital yang terstruktur, terukur, dan intuitif.
+                {t[lang].scrollLead}
               </p>
               <div
                 style={{
@@ -682,7 +1095,7 @@ export default function Home() {
                   boxShadow: "0 4px 24px rgba(0, 0, 0, 0.4)",
                 }}
               >
-                <span>Scroll Down Untuk Menjelajahi</span>
+                <span>{t[lang].scrollExplore}</span>
                 <span style={{ fontSize: "16px", transform: "translateY(1px)" }}>↓</span>
               </div>
             </div>
@@ -697,10 +1110,10 @@ export default function Home() {
             <div className="hero-layout">
               <AnimatedContent distance={40} direction="vertical" duration={0.9} ease="power3.out" threshold={0.15} stagger={0.1}>
                 <h1 className="hero-huge-display">
-                  Membangun solusi digital yang <span>bermakna.</span>
+                  {t[lang].heroHeadingPrefix}<span>{t[lang].heroHeadingHighlight}</span>
                 </h1>
                 <p className="hero-lead">
-                  Mahasiswa Teknik Informatika Universitas Tarumanagara yang berpengalaman dalam pengembangan web serta aplikasi mobile, dengan minat kuat di bidang data science. Bertujuan untuk menyatukan data dengan pengalaman pengguna yang nyaman.
+                  {t[lang].heroLead}
                 </p>
                   <div className="hero-cta-group">
                     <a
@@ -709,7 +1122,7 @@ export default function Home() {
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      Lihat CV
+                      {t[lang].viewCv}
                     </a>
                   </div>
               </AnimatedContent>
@@ -717,20 +1130,20 @@ export default function Home() {
               <AnimatedContent distance={50} direction="vertical" duration={1} ease="power3.out" delay={0.2} threshold={0.1}>
                 <div className="hero-meta-row">
                   <div className="hero-meta-item">
-                    <small>Program Studi</small>
-                    <strong>S1 Teknik Informatika</strong>
+                    <small>{t[lang].heroMetaMajorLabel}</small>
+                    <strong>{t[lang].heroMetaMajorValue}</strong>
                   </div>
                   <div className="hero-meta-item">
-                    <small>Kampus</small>
-                    <strong>Universitas Tarumanagara</strong>
+                    <small>{t[lang].heroMetaUnivLabel}</small>
+                    <strong>{t[lang].heroMetaUnivValue}</strong>
                   </div>
                   <div className="hero-meta-item">
-                    <small>Indeks Prestasi Kumulatif</small>
+                    <small>{t[lang].heroMetaGpaLabel}</small>
                     <strong>3.93 / 4.00</strong>
                   </div>
                   <div className="hero-meta-item">
-                    <small>Status Akademik</small>
-                    <strong>Semester 5</strong>
+                    <small>{t[lang].heroMetaStatusLabel}</small>
+                    <strong>{t[lang].heroMetaStatusValue}</strong>
                   </div>
                 </div>
               </AnimatedContent>
@@ -741,19 +1154,12 @@ export default function Home() {
           <section id="projects" className="section content">
             <AnimatedContent distance={30} direction="vertical" duration={0.7} ease="power3.out" threshold={0.15}>
               <div className="section-head">
-                <h2 className="section-title">Proyek Pilihan</h2>
+                <h2 className="section-title">{t[lang].projectsTitle}</h2>
               </div>
             </AnimatedContent>
 
             <div className="project-filter-row">
-              {(
-                [
-                  ["all", "Semua Kategori"],
-                  ["web", "Web Development"],
-                  ["mobile", "Mobile App"],
-                  ["data", "Data Science"],
-                ] as const
-              ).map(([cat, label]) => (
+              {t[lang].filterCategories.map(([cat, label]) => (
                 <button
                   key={cat}
                   type="button"
@@ -779,7 +1185,7 @@ export default function Home() {
                         setSelectedProject(p);
                       }
                     }}
-                    aria-label={`Lihat detail proyek: ${p.title}`}
+                    aria-label={`${t[lang].projectCardAction}: ${p.title}`}
                   >
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
                       <span className="project-card-num">{p.num}</span>
@@ -789,7 +1195,7 @@ export default function Home() {
                     <p>{p.desc}</p>
                     <div className="project-card-footer-actions">
                       <span className="project-card-action-text">
-                        Detail Proyek →
+                        {t[lang].projectCardAction}
                       </span>
                     </div>
                     <div className="project-card-tags">
@@ -807,30 +1213,14 @@ export default function Home() {
           <section id="experiences" className="section content">
             <AnimatedContent distance={30} direction="vertical" duration={0.7} ease="power3.out" threshold={0.15}>
               <div className="section-head">
-                <h2 className="section-title">Pengalaman Kerja &amp; Kepanitiaan</h2>
+                <h2 className="section-title">{t[lang].expTitle}</h2>
               </div>
             </AnimatedContent>
 
             <div className="experience-cols">
               <div>
-                <h3 className="exp-group-title">Pengalaman Asisten Dosen: Universitas Tarumanagara</h3>
-{[
-                  {
-                    role: "Asisten Dosen: Big Data",
-                    period: "Agustus 2026 - Desember 2026",
-                    desc: "Membimbing praktikum 27 mahasiswa lintas jurusan dalam pemrosesan dan analisis big data menggunakan Python, mengevaluasi penugasan mingguan, dan memfasilitasi sesi tanya-jawab teknis.",
-                  },
-                  {
-                    role: "Asisten Dosen: Database Systems",
-                    period: "Agustus 2026 - Desember 2026",
-                    desc: "Mengajar modul praktikum basis data untuk 43 mahasiswa terkait perancangan ERD relasional, implementasi normalisasi 3NF, dan optimasi kueri SQL Oracle.",
-                  },
-                  {
-                    role: "Asisten Dosen: Algebra and Discrete Mathematics",
-                    period: "Februari 2026 - Juni 2026",
-                    desc: "Membimbing 84 mahasiswa dalam dua kelas praktikum teori vector, logika proposisi, dan aljabar matriks, serta menyusun standardisasi penilaian responsi.",
-                  },
-                ].map((item) => (
+                <h3 className="exp-group-title">{t[lang].asdosTitle}</h3>
+                {teachingAssistantsData[lang].map((item) => (
                   <AnimatedContent key={item.role} distance={35} direction="vertical" duration={0.75} ease="power3.out" threshold={0.12}>
                     <article className="exp-card">
                       <div className="exp-header">
@@ -844,28 +1234,20 @@ export default function Home() {
               </div>
 
               <div>
-                <h3 className="exp-group-title">Organisasi &amp; Kepanitiaan</h3>
-                <AnimatedContent distance={35} direction="vertical" duration={0.75} ease="power3.out" threshold={0.12}>
-                  <article className="org-card">
-                    <h4>Tarumanagara English Club (TEC)</h4>
-                    <div className="org-role">Anggota UKM · 2024 - Sekarang</div>
-                    <ul>
-                      <li>Koordinator Divisi Perlengkapan dan Konsumsi pada National English Competition 2025.</li>
-                      <li>Anggota Divisi Perlengkapan dan Konsumsi pada kepanitiaan TEC Anniversary dan penyelenggaraan TOEFL Test.</li>
-                    </ul>
-                  </article>
-                </AnimatedContent>
-
-                <AnimatedContent distance={35} direction="vertical" duration={0.75} ease="power3.out" delay={0.1} threshold={0.12}>
-                  <article className="org-card">
-                    <h4>BEM FTI Universitas Tarumanagara</h4>
-                    <div className="org-role">Kepanitiaan Fakultas · 2025 - 2026</div>
-                    <ul>
-                      <li>Anggota Divisi Supply dan Logistics pada penyelenggaraan festival teknologi tahunan I/O Festival 2026.</li>
-                      <li>Anggota Divisi Perlengkapan dan Konsumsi pada acara penyambutan mahasiswa baru Welcoming Party 2025.</li>
-                    </ul>
-                  </article>
-                </AnimatedContent>
+                <h3 className="exp-group-title">{t[lang].orgTitle}</h3>
+                {organizationsData[lang].map((org, idx) => (
+                  <AnimatedContent key={org.name} distance={35} direction="vertical" duration={0.75} ease="power3.out" delay={idx * 0.1} threshold={0.12}>
+                    <article className="org-card">
+                      <h4>{org.name}</h4>
+                      <div className="org-role">{org.role}</div>
+                      <ul>
+                        {org.items.map((bullet, bIdx) => (
+                          <li key={bIdx}>{bullet}</li>
+                        ))}
+                      </ul>
+                    </article>
+                  </AnimatedContent>
+                ))}
               </div>
             </div>
           </section>
@@ -874,7 +1256,7 @@ export default function Home() {
           <section id="about-skills" className="section content">
             <AnimatedContent distance={30} direction="vertical" duration={0.7} ease="power3.out" threshold={0.15}>
               <div className="section-head">
-                <h2 className="section-title">Tentang &amp; Keahlian</h2>
+                <h2 className="section-title">{t[lang].aboutTitle}</h2>
               </div>
             </AnimatedContent>
 
@@ -884,37 +1266,37 @@ export default function Home() {
                   <div className="about-quote-header">
                     <div className="quote-icon" aria-hidden="true">&ldquo;</div>
                     <p className="highlight-para">
-                      Produk digital yang baik lahir dari bagian yang terstruktur dan antarmuka yang mudah dipahami, dengan fokus utama pada pemecahan masalah nyata.
+                      {t[lang].aboutQuote}
                     </p>
                   </div>
                   <div className="about-narrative">
                     <p>
-                      Saya Charless, mahasiswa Teknik Informatika yang mengutamakan ketelitian dalam mengolah data maupun membangun aplikasi web dan mobile yang rapi dan fungsional.
+                      {t[lang].aboutP1}
                     </p>
                     <p>
-                      Melalui peran sebagai Asisten Dosen dan pengalaman berorganisasi di kampus, saya terbiasa untuk berkomunikasi efektif dan berkontribusi secara adaptif di berbagai peran tim.
+                      {t[lang].aboutP2}
                     </p>
                   </div>
                   <div className="about-pillars-grid">
                     <div className="about-pillar-card">
                       <span className="pillar-num">01</span>
                       <div>
-                        <strong>Web &amp; Mobile</strong>
-                        <p>Next.js, React &amp; Flutter</p>
+                        <strong>{t[lang].pillar1Title}</strong>
+                        <p>{t[lang].pillar1Desc}</p>
                       </div>
                     </div>
                     <div className="about-pillar-card">
                       <span className="pillar-num">02</span>
                       <div>
-                        <strong>Data &amp; AI</strong>
-                        <p>Python, ML &amp; SQL</p>
+                        <strong>{t[lang].pillar2Title}</strong>
+                        <p>{t[lang].pillar2Desc}</p>
                       </div>
                     </div>
                     <div className="about-pillar-card">
                       <span className="pillar-num">03</span>
                       <div>
-                        <strong>Akademik</strong>
-                        <p>Menjadi Asisten Dosen</p>
+                        <strong>{t[lang].pillar3Title}</strong>
+                        <p>{t[lang].pillar3Desc}</p>
                       </div>
                     </div>
                   </div>
@@ -922,7 +1304,7 @@ export default function Home() {
               </AnimatedContent>
 
               <div className="skills-grid">
-                {skills.map((cat, i) => (
+                {skillsData[lang].map((cat, i) => (
                   <AnimatedContent key={cat.category} distance={30} direction="vertical" duration={0.7} ease="power3.out" delay={i * 0.08} threshold={0.1}>
                     <div className="skill-category-card">
                       <div className="skill-category-header">
@@ -944,7 +1326,7 @@ export default function Home() {
           <section id="education-certs" className="section content">
             <AnimatedContent distance={30} direction="vertical" duration={0.7} ease="power3.out" threshold={0.15}>
               <div className="section-head">
-                <h2 className="section-title">Pendidikan &amp; Sertifikasi</h2>
+                <h2 className="section-title">{t[lang].eduTitle}</h2>
               </div>
             </AnimatedContent>
 
@@ -952,19 +1334,19 @@ export default function Home() {
               <div className="education-col">
                 <AnimatedContent distance={40} direction="horizontal" duration={0.85} ease="power3.out" threshold={0.1}>
                   <div className="education-card">
-                    <h3>S1 Teknik Informatika</h3>
-                    <p>Universitas Tarumanagara · Jakarta, Indonesia</p>
+                    <h3>{t[lang].eduS1Title}</h3>
+                    <p>{t[lang].eduS1Univ}</p>
                     <div className="edu-stats-grid">
                       <div className="edu-stat">
-                        <span>IPK Kumulatif</span>
+                        <span>{t[lang].eduS1GpaLabel}</span>
                         <strong>3.93</strong>
                       </div>
                       <div className="edu-stat">
-                        <span>Semester</span>
-                        <strong>Semester 5</strong>
+                        <span>{t[lang].eduS1SemLabel}</span>
+                        <strong>{t[lang].eduS1SemValue}</strong>
                       </div>
                       <div className="edu-stat">
-                        <span>Masa Studi</span>
+                        <span>{t[lang].eduS1PeriodLabel}</span>
                         <strong>2024 - 2028</strong>
                       </div>
                     </div>
@@ -973,19 +1355,19 @@ export default function Home() {
 
                 <AnimatedContent distance={40} direction="horizontal" duration={0.85} ease="power3.out" delay={0.1} threshold={0.1}>
                   <div className="education-card">
-                    <h3>SMK · Multimedia</h3>
-                    <p>SMK Pelita IV · Jakarta, Indonesia</p>
+                    <h3>{t[lang].eduSmkTitle}</h3>
+                    <p>{t[lang].eduSmkSchool}</p>
                     <div className="edu-stats-grid">
                       <div className="edu-stat">
-                        <span>Nilai Akhir</span>
+                        <span>{t[lang].eduSmkGradeLabel}</span>
                         <strong>89.42</strong>
                       </div>
                       <div className="edu-stat">
-                        <span>Status</span>
-                        <strong>Lulus</strong>
+                        <span>{t[lang].eduSmkStatusLabel}</span>
+                        <strong>{t[lang].eduSmkStatusValue}</strong>
                       </div>
                       <div className="edu-stat">
-                        <span>Masa Studi</span>
+                        <span>{t[lang].eduSmkPeriodLabel}</span>
                         <strong>2021 - 2024</strong>
                       </div>
                     </div>
@@ -1007,7 +1389,7 @@ export default function Home() {
                           setSelectedCert(cert);
                         }
                       }}
-                      aria-label={`Buka pratinjau sertifikat: ${cert.title}`}
+                      aria-label={`${t[lang].certCardAction}: ${cert.title}`}
                     >
                       <div className="cert-card-main">
                         <div className="cert-icon">{cert.mark}</div>
@@ -1017,7 +1399,7 @@ export default function Home() {
                         </div>
                       </div>
                       <div className="cert-click-hint" title="Klik untuk melihat pratinjau sertifikat">
-                        <span>Lihat Sertifikat</span>
+                        <span>{t[lang].certCardAction}</span>
                         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
                           <polyline points="15 3 21 3 21 9" />
@@ -1035,15 +1417,15 @@ export default function Home() {
           <section id="contact" className="section content">
             <AnimatedContent distance={40} direction="vertical" duration={0.9} ease="power3.out" threshold={0.1}>
               <div className="contact-container">
-                <h2>Mari Terhubung</h2>
+                <h2>{t[lang].contactTitle}</h2>
                 <p>
-                  Terbuka untuk kesempatan program magang, proyek web maupun mobile, riset, serta kolaborasi bersama.
+                  {t[lang].contactLead}
                 </p>
 
                 <div className="email-pill-box">
                   <code>c.charlesswork@gmail.com</code>
                   <button type="button" className="btn-filled-plum" onClick={copyEmail}>
-                    {copied ? "Email Tersalin" : "Salin Email"}
+                    {copied ? t[lang].copyEmailSuccess : t[lang].copyEmailDefault}
                   </button>
                 </div>
 
@@ -1089,11 +1471,11 @@ export default function Home() {
               </span>
               <div>
                 <strong>Charless</strong>
-                <p>Web, Mobile &amp; Data · Jakarta, Indonesia</p>
+                <p>{t[lang].footerRole}</p>
               </div>
             </div>
             <div style={{ paddingRight: "52px" }}>
-              <small>© 2026 Charless · Crafted with passion</small>
+              <small>{t[lang].footerRights}</small>
             </div>
           </div>
         </div>
