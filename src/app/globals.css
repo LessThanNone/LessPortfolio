@@ -32,6 +32,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 80px;
+  overflow-x: clip;
 }
 
 body {
@@ -43,6 +44,7 @@ body {
   line-height: 1.5;
   letter-spacing: -0.16px;
   -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
 }
 
 :root {
@@ -190,6 +192,7 @@ a {
 }
 
 .nav-wrap {
+  position: relative;
   width: min(1140px, calc(100% - 24px));
   height: 72px;
   margin: auto;
@@ -248,6 +251,44 @@ a {
 
 .site-pill-nav .pill-nav__bar {
   border: 1px solid rgba(72, 3, 85, 0.08);
+}
+
+.site-pill-nav[data-collapsed] {
+  position: static;
+  width: auto;
+  justify-self: end;
+  justify-content: flex-end;
+}
+
+.nav-wrap:has(.site-pill-nav[data-collapsed]) {
+  grid-template-columns: 1fr auto auto;
+}
+
+.nav-wrap:has(.site-pill-nav[data-collapsed]) .brand {
+  order: 1;
+}
+
+.nav-wrap:has(.site-pill-nav[data-collapsed]) .header-cta-wrap {
+  order: 2;
+}
+
+.nav-wrap:has(.site-pill-nav[data-collapsed]) .site-pill-nav {
+  order: 3;
+}
+
+.site-pill-nav .pill-nav__panel {
+  top: calc(100% + 8px);
+  padding: 8px;
+  background: rgba(250, 250, 252, 0.96);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(72, 3, 85, 0.1);
+  box-shadow: 0 20px 44px -12px rgba(72, 3, 85, 0.22);
+  z-index: 60;
+}
+
+.site-pill-nav .pill-nav__panel .pill-nav__rim {
+  display: none;
 }
 
 .header-cta-wrap {
@@ -370,7 +411,7 @@ a {
 
 .hero-huge-display {
   font-family: var(--font-display);
-  font-size: clamp(48px, 8.5vw, 112px);
+  font-size: clamp(34px, 8.5vw, 112px);
   font-weight: 200;
   line-height: 1.08;
   letter-spacing: -1px;
@@ -415,14 +456,14 @@ a {
 @media (max-width: 900px) {
   .hero-meta-row {
     grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
+    gap: 18px;
   }
 }
 
-@media (max-width: 520px) {
+@media (max-width: 380px) {
   .hero-meta-row {
     grid-template-columns: 1fr;
-    gap: 16px;
+    gap: 14px;
   }
 }
 
@@ -1250,6 +1291,10 @@ a {
   font-size: 12px;
 }
 
+.footer-rights {
+  padding-right: 52px;
+}
+
 /* Modals */
 .modal-backdrop,
 .detail-modal-backdrop {
@@ -1547,20 +1592,54 @@ a {
 }
 
 @media (max-width: 768px) {
-  .header-cta-btn {
-    display: none;
+  .nav-wrap {
+    height: 64px;
+    gap: 10px;
+    grid-template-columns: 1fr auto auto;
+  }
+
+  .nav-wrap .brand {
+    order: 1;
+  }
+
+  .nav-wrap .header-cta-wrap {
+    order: 2;
+  }
+
+  .nav-wrap .site-pill-nav {
+    order: 3;
+    justify-self: end;
   }
 
   .section {
     padding: 48px 0;
   }
 
+  .section-head {
+    margin-bottom: 24px;
+  }
+
   .section-title {
-    font-size: 32px;
+    font-size: 30px;
+    letter-spacing: -1px;
   }
 
   .hero {
-    padding: 48px 0 36px;
+    padding: 44px 0 36px;
+  }
+
+  .hero-lead {
+    font-size: 16px;
+    margin-bottom: 24px;
+  }
+
+  .hero-meta-row {
+    margin-top: 32px;
+    padding: 18px 14px;
+  }
+
+  .hero-meta-item strong {
+    font-size: 16px;
   }
 
   .contact-container {
@@ -1568,13 +1647,19 @@ a {
   }
 
   .contact-container h2 {
-    font-size: 32px;
+    font-size: 30px;
   }
 
   .email-pill-box {
     flex-direction: column;
     padding: 12px;
-    border-radius: 12px;
+    border-radius: 14px;
+    width: 100%;
+    max-width: 340px;
+  }
+
+  .email-pill-box .btn-filled-plum {
+    width: 100%;
   }
 
   .about-pillars-grid {
@@ -1582,8 +1667,206 @@ a {
     gap: 10px;
   }
 
+  .about-pillar-card {
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 16px;
+  }
+
   .modal-actions-group .btn-modal-action {
     width: 100%;
+  }
+
+  .site-footer {
+    padding: 32px 0 76px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .footer-rights {
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .nav-wrap {
+    width: calc(100% - 16px);
+    padding: 0 4px;
+    gap: 8px;
+  }
+
+  .brand {
+    gap: 8px;
+  }
+
+  .brand-monogram {
+    width: 28px;
+    height: 28px;
+  }
+
+  .brand-text {
+    font-size: 13px;
+  }
+
+  .site-pill-nav[data-collapsed] {
+    --pn-h: 34px !important;
+    --pn-inner: 30px !important;
+  }
+
+  .header-cta-wrap {
+    gap: 6px;
+  }
+
+  .header-cta-btn {
+    height: 34px;
+    padding: 0 12px;
+    font-size: 11.5px;
+    white-space: nowrap;
+  }
+
+  .lang-toggle {
+    height: 34px;
+    padding: 2px;
+  }
+
+  .lang-btn {
+    padding: 4px 8px;
+    font-size: 11px;
+  }
+
+  .project-filter-row {
+    gap: 6px;
+    margin-bottom: 24px;
+  }
+
+  .filter-pill {
+    padding: 7px 14px;
+    font-size: 11.5px;
+  }
+
+  .project-card {
+    padding: 22px 20px;
+  }
+
+  .project-card h3 {
+    font-size: 20px;
+    margin: 12px 0 8px;
+  }
+
+  .exp-group-title {
+    font-size: 19px;
+  }
+
+  .exp-card,
+  .org-card {
+    padding: 20px 18px;
+  }
+
+  .exp-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .exp-badge {
+    white-space: normal;
+  }
+
+  .about-dossier-card {
+    padding: 22px 18px;
+  }
+
+  .about-quote-header {
+    padding-left: 14px;
+    margin-bottom: 18px;
+  }
+
+  .about-quote-header .highlight-para {
+    font-size: 17px;
+  }
+
+  .skill-category-card {
+    padding: 18px;
+  }
+
+  .education-card {
+    padding: 20px 18px;
+  }
+
+  .education-card h3 {
+    font-size: 19px;
+  }
+
+  .edu-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .edu-stat {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+  }
+
+  .edu-stat span {
+    margin-bottom: 0;
+  }
+
+  .edu-stat strong {
+    font-size: 15px;
+  }
+
+  .cert-card {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .cert-card:hover {
+    transform: translateY(-2px);
+  }
+
+  .cert-click-hint {
+    align-self: flex-end;
+  }
+
+  .modal-backdrop,
+  .detail-modal-backdrop {
+    padding: 12px;
+  }
+
+  .modal-card,
+  .detail-modal-card {
+    padding: 24px 18px;
+    border-radius: 14px;
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+
+  .modal-card h3,
+  .detail-modal-card h3 {
+    font-size: 20px;
+    padding-right: 32px;
+  }
+
+  .back-to-top {
+    bottom: 16px;
+    right: 16px;
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (max-width: 360px) {
+  .brand-text {
+    display: none;
   }
 }
 

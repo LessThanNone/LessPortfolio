@@ -45,6 +45,7 @@ const ScrollExpand = ({
   const hintRef = useRef(null);
 
   const propsRef = useRef({});
+  const progressRef = useRef(0);
   propsRef.current = {
     startWidth,
     startHeight,
@@ -60,6 +61,7 @@ const ScrollExpand = ({
   };
 
   const applyProgress = useCallback(p => {
+    progressRef.current = p;
     const frame = frameRef.current;
     const media = mediaRef.current;
     if (!frame || !media) return;
@@ -186,6 +188,10 @@ const ScrollExpand = ({
       ro.disconnect();
     };
   }, [applyProgress, useWindowScroll]);
+
+  useEffect(() => {
+    applyProgress(progressRef.current);
+  }, [startWidth, startHeight, startRadius, endRadius, mediaZoom, overlayScrim, enabled, applyProgress]);
 
   const media =
     mediaType === 'video' ? (

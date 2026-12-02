@@ -605,7 +605,17 @@ export default function Home() {
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(null);
   const [selectedCert, setSelectedCert] = useState<CertificateItem | null>(null);
   const [welcomeKey, setWelcomeKey] = useState(0);
+  const [isMobile, setIsMobile] = useState(false);
   const hasLeftWelcomeRef = useRef(false);
+
+  useEffect(() => {
+    const checkMobile = () => {
+      setIsMobile(window.innerWidth <= 640);
+    };
+    checkMobile();
+    window.addEventListener("resize", checkMobile, { passive: true });
+    return () => window.removeEventListener("resize", checkMobile);
+  }, []);
 
   useEffect(() => {
     try {
@@ -1042,9 +1052,9 @@ export default function Home() {
             }
             scrollHint={t[lang].scrollHint}
             useWindowScroll
-            startWidth={42}
-            startHeight={58}
-            startRadius={24}
+            startWidth={isMobile ? 80 : 42}
+            startHeight={isMobile ? 42 : 58}
+            startRadius={isMobile ? 18 : 24}
             endRadius={0}
             mediaZoom={1.35}
             scrollDistance={1.3}
@@ -1057,7 +1067,7 @@ export default function Home() {
               <h2
                 style={{
                   fontFamily: "var(--font-heading)",
-                  fontSize: "clamp(30px, 4.8vw, 52px)",
+                  fontSize: "clamp(26px, 5vw, 52px)",
                   fontWeight: 400,
                   margin: "12px 0 16px",
                   lineHeight: 1.15,
@@ -1070,7 +1080,7 @@ export default function Home() {
               </h2>
               <p
                 style={{
-                  fontSize: "16px",
+                  fontSize: "clamp(14px, 3.6vw, 16px)",
                   color: "rgba(250, 250, 252, 0.9)",
                   lineHeight: 1.65,
                   margin: "0 auto 24px",
@@ -1084,18 +1094,19 @@ export default function Home() {
                 style={{
                   display: "inline-flex",
                   alignItems: "center",
-                  gap: "10px",
-                  padding: "10px 24px",
+                  gap: "8px",
+                  padding: "10px 20px",
                   borderRadius: "9999px",
                   background: "rgba(255, 255, 255, 0.08)",
                   border: "1px solid rgba(255, 255, 255, 0.25)",
                   backdropFilter: "blur(10px)",
                   color: "#FAFAFC",
-                  fontSize: "13px",
+                  fontSize: "clamp(11px, 2.8vw, 13px)",
                   letterSpacing: "0.04em",
                   textTransform: "uppercase",
                   fontWeight: 500,
                   boxShadow: "0 4px 24px rgba(0, 0, 0, 0.4)",
+                  maxWidth: "100%",
                 }}
               >
                 <span>{t[lang].scrollExplore}</span>
@@ -1477,7 +1488,7 @@ export default function Home() {
                 <p>{t[lang].footerRole}</p>
               </div>
             </div>
-            <div style={{ paddingRight: "52px" }}>
+            <div className="footer-rights">
               <small>{t[lang].footerRights}</small>
             </div>
           </div>

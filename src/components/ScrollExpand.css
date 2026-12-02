@@ -53,6 +53,12 @@
   box-shadow: 0 24px 80px -10px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(255, 255, 255, 0.12);
 }
 
+@media (max-width: 640px) {
+  .scroll-expand__frame {
+    clip-path: inset(29% 10% 29% 10% round 18px);
+  }
+}
+
 .scroll-expand__media {
   position: absolute;
   inset: 0;
