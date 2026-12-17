@@ -1364,6 +1364,98 @@ a {
   color: #fff;
 }
 
+/* CV Selection Modal */
+.cv-modal-card {
+  max-width: 480px;
+}
+
+.cv-modal-card h3 {
+  margin-top: 0;
+}
+
+.cv-modal-desc {
+  margin-bottom: 20px !important;
+  color: var(--muted) !important;
+}
+
+.cv-options-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.cv-option-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: var(--surface-raised);
+  border: 1px solid var(--border-card);
+  text-decoration: none;
+  color: var(--ink);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cv-option-card:hover {
+  background: var(--faint);
+  border-color: rgba(72, 3, 85, 0.32);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -8px rgba(72, 3, 85, 0.14);
+}
+
+.cv-option-badge {
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  background: var(--ink);
+  color: var(--faint);
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.cv-option-card:hover .cv-option-badge {
+  background: var(--link);
+  transform: scale(1.04);
+}
+
+.cv-option-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.cv-option-meta strong {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.cv-option-meta small {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.cv-option-arrow {
+  font-size: 15px;
+  color: var(--link);
+  font-weight: 500;
+  transition: transform 0.2s ease;
+}
+
+.cv-option-card:hover .cv-option-arrow {
+  transform: translate(2px, -2px);
+}
+
 /* Project Detail Modal - Option 1 (Intro + 2 Columns) */
 .project-modal-wide {
   max-width: 680px;

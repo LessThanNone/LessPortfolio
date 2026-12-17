@@ -344,6 +344,13 @@ const t = {
       { label: "Kontak", href: "#contact" },
     ],
     viewCv: "Lihat CV",
+    cvModalTitle: "Pilih Bahasa CV",
+    cvModalDesc: "Pilih versi CV yang ingin Anda buka di tab baru.",
+    cvModalCloseAria: "Tutup pilihan CV",
+    cvIdTitle: "CV Bahasa Indonesia",
+    cvIdSub: "Format PDF",
+    cvEnTitle: "CV English",
+    cvEnSub: "Format PDF",
     noticeBadge: "Pemberitahuan",
     noticeTitle: "Selamat Datang di Portofolio Saya",
     noticeDesc:
@@ -434,6 +441,13 @@ const t = {
       { label: "Contact", href: "#contact" },
     ],
     viewCv: "View CV",
+    cvModalTitle: "Select CV Language",
+    cvModalDesc: "Choose which CV version you would like to open in a new tab.",
+    cvModalCloseAria: "Close CV selection",
+    cvIdTitle: "CV Bahasa Indonesia",
+    cvIdSub: "PDF Format",
+    cvEnTitle: "CV English",
+    cvEnSub: "PDF Format",
     noticeBadge: "Notice",
     noticeTitle: "Welcome to My Portfolio",
     noticeDesc:
@@ -604,6 +618,7 @@ export default function Home() {
   const [projectCategory, setProjectCategory] = useState<"all" | "web" | "mobile" | "data">("all");
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(null);
   const [selectedCert, setSelectedCert] = useState<CertificateItem | null>(null);
+  const [showCvModal, setShowCvModal] = useState(false);
   const [welcomeKey, setWelcomeKey] = useState(0);
   const [isMobile, setIsMobile] = useState(false);
   const hasLeftWelcomeRef = useRef(false);
@@ -696,6 +711,7 @@ export default function Home() {
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
+        if (showCvModal) setShowCvModal(false);
         if (selectedCert) setSelectedCert(null);
         if (selectedProject) setSelectedProject(null);
         if (showNotice) closeNotice();
@@ -703,7 +719,7 @@ export default function Home() {
     };
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [selectedProject, selectedCert, showNotice]);
+  }, [selectedProject, selectedCert, showNotice, showCvModal]);
 
   const toggleLang = (newLang: "id" | "en") => {
     setLang(newLang);
@@ -769,6 +785,64 @@ export default function Home() {
         </div>
       )}
       */}
+
+      {/* CV Language Selection Modal */}
+      {showCvModal && (
+        <div
+          className="modal-backdrop"
+          onClick={() => setShowCvModal(false)}
+          role="dialog"
+          aria-modal="true"
+        >
+          <div
+            className="modal-card cv-modal-card"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              type="button"
+              className="modal-close-btn"
+              onClick={() => setShowCvModal(false)}
+              aria-label={t[lang].cvModalCloseAria}
+            >
+              ✕
+            </button>
+            <h3>{t[lang].cvModalTitle}</h3>
+            <p className="cv-modal-desc">{t[lang].cvModalDesc}</p>
+
+            <div className="cv-options-grid">
+              <a
+                href="/CV Charless.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="cv-option-card"
+                onClick={() => setShowCvModal(false)}
+              >
+                <span className="cv-option-badge">ID</span>
+                <div className="cv-option-meta">
+                  <strong>{t[lang].cvIdTitle}</strong>
+                  <small>{t[lang].cvIdSub}</small>
+                </div>
+                <span className="cv-option-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <a
+                href="/CV Charless English.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="cv-option-card"
+                onClick={() => setShowCvModal(false)}
+              >
+                <span className="cv-option-badge">EN</span>
+                <div className="cv-option-meta">
+                  <strong>{t[lang].cvEnTitle}</strong>
+                  <small>{t[lang].cvEnSub}</small>
+                </div>
+                <span className="cv-option-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* Detail Project Modal */}
       {activeModalProject && (
@@ -1006,14 +1080,13 @@ export default function Home() {
                 EN
               </button>
             </div>
-            <a
+            <button
+              type="button"
               className="btn-filled-plum header-cta-btn"
-              href="/CV Charless.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
+              onClick={() => setShowCvModal(true)}
             >
               {t[lang].viewCv}
-            </a>
+            </button>
           </div>
         </div>
         {/* Reading Progress Bar */}
@@ -1129,16 +1202,15 @@ export default function Home() {
                 <p className="hero-lead">
                   {t[lang].heroLead}
                 </p>
-                  <div className="hero-cta-group">
-                    <a
-                      className="btn-filled-plum"
-                      href="/CV Charless.pdf"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      {t[lang].viewCv}
-                    </a>
-                  </div>
+                <div className="hero-cta-group">
+                  <button
+                    type="button"
+                    className="btn-filled-plum"
+                    onClick={() => setShowCvModal(true)}
+                  >
+                    {t[lang].viewCv}
+                  </button>
+                </div>
               </AnimatedContent>
 
               <AnimatedContent distance={50} direction="vertical" duration={1} ease="power3.out" delay={0.2} threshold={0.1}>
