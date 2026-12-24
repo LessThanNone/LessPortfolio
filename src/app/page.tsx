@@ -74,6 +74,22 @@ const projectsData: Record<"id" | "en", ProjectItem[]> = {
     {
       num: "04",
       category: "web",
+      meta: "Distributed Systems · 2025",
+      title: "TechType - Distributed Typing Race & Simulasi Jaringan",
+      desc: "Permainan typing race multiplayer real-time berbasis Python (asyncio, TCP socket, WebSocket, SQLite) pada simulasi jaringan GNS3 dan Ubuntu Server, mencakup segmentasi DMZ, VLSM, firewall UFW, serta VPN WireGuard.",
+      fullDesc:
+        "Aplikasi permainan typing race multiplayer real-time berbasis Python (asyncio, aiohttp, TCP socket, WebSocket, SQLite) yang disimulasikan dalam jaringan terdistribusi GNS3 dan VirtualBox lengkap dengan firewall serta VPN.",
+      problem:
+        "Permainan multiplayer berbasis web membutuhkan komunikasi dua arah yang responsif tanpa risiko manipulasi skor dari sisi klien, serta penanganan saat pemain terputus di tengah laga. Di sisi jaringan, akses klien eksternal ke server juga berisiko membuka celah menuju jaringan internal tanpa isolasi yang tepat.",
+      solution:
+        "Membangun arsitektur client-server asinkron dengan bridge WebSocket–TCP, matchmaking otomatis, penanganan disconnect, leaderboard Top 10 (SQLite/SQLAlchemy async), dan validasi WPM di sisi server. Server ditempatkan pada DMZ di GNS3 menggunakan VLSM (7 subnet), static routing, NAT/ACL, firewall stateful UFW/iptables, serta VPN WireGuard untuk akses SSH/SFTP dan permainan lintas zona.",
+      tags: ["Python", "asyncio", "WebSocket", "GNS3", "UFW", "WireGuard"],
+      link: "https://github.com/KamingLo/TechType",
+      reportUrl: "Laporan Distributed System.pdf",
+    },
+    {
+      num: "05",
+      category: "web",
       meta: "Back-End Programming · 2024",
       title: "iClick - Click Speed Test Game",
       desc: "Game uji kecepatan klik berbasis web menggunakan Node.js, Express.js, MongoDB, dan WebSocket dengan mode klik mouse atau spasi, papan peringkat, sistem pertemanan, serta fitur chat real-time.",
@@ -88,7 +104,7 @@ const projectsData: Record<"id" | "en", ProjectItem[]> = {
       demoUrl: "https://youtu.be/Cf8Y80dZcJo?si=lO1v1NChzOVsbwZ0",
     },
     {
-      num: "05",
+      num: "06",
       category: "mobile",
       meta: "Mobile Programming · 2025",
       title: "Learra - Mobile Insurance Application",
@@ -104,7 +120,7 @@ const projectsData: Record<"id" | "en", ProjectItem[]> = {
       demoUrl: "https://youtu.be/BrQjxDMiyUM?si=FfNFlrkYqdE4SUhN",
     },
     {
-      num: "06",
+      num: "07",
       category: "data",
       meta: "Data Mining · 2026",
       title: "Pemodelan Prediksi Kepuasan Kerja Karyawan",
@@ -171,6 +187,22 @@ const projectsData: Record<"id" | "en", ProjectItem[]> = {
     {
       num: "04",
       category: "web",
+      meta: "Distributed Systems · 2025",
+      title: "TechType - Distributed Typing Race & Network Simulation",
+      desc: "Real-time multiplayer typing race game built with Python (asyncio, TCP sockets, WebSockets, SQLite) simulated on GNS3 and Ubuntu Server, featuring DMZ segmentation, VLSM, UFW firewall, and WireGuard VPN.",
+      fullDesc:
+        "A real-time multiplayer typing race web application built with Python (asyncio, aiohttp, TCP sockets, WebSockets, SQLite) simulated inside a distributed GNS3 and VirtualBox network secured by a firewall and VPN.",
+      problem:
+        "Real-time multiplayer web games require responsive full-duplex communication without client-side score manipulation, alongside reliable session cleanup when players disconnect mid-match. On the network side, exposing a server to external clients also risks unauthorized access to internal zones without proper isolation and traffic filtering.",
+      solution:
+        "Built an asynchronous client-server architecture with a WebSocket–TCP bridge, automated matchmaking, disconnect handling, a Top 10 leaderboard (SQLite/SQLAlchemy async), and server-side WPM validation. Deployed the server inside a DMZ in GNS3 using VLSM (7 subnets), static routing, NAT/ACL, a stateful UFW/iptables firewall, and WireGuard VPN for encrypted SSH/SFTP access and cross-zone gameplay.",
+      tags: ["Python", "asyncio", "WebSocket", "GNS3", "UFW", "WireGuard"],
+      link: "https://github.com/KamingLo/TechType",
+      reportUrl: "Laporan Distributed System.pdf",
+    },
+    {
+      num: "05",
+      category: "web",
       meta: "Back-End Programming · 2024",
       title: "iClick - Click Speed Test Game",
       desc: "Web-based click speed test game built with Node.js, Express.js, MongoDB, and WebSockets featuring mouse/spacebar modes, global leaderboards, friend systems, and real-time multiplayer chat.",
@@ -185,7 +217,7 @@ const projectsData: Record<"id" | "en", ProjectItem[]> = {
       demoUrl: "https://youtu.be/Cf8Y80dZcJo?si=lO1v1NChzOVsbwZ0",
     },
     {
-      num: "05",
+      num: "06",
       category: "mobile",
       meta: "Mobile Programming · 2025",
       title: "Learra - Mobile Insurance Application",
@@ -201,7 +233,7 @@ const projectsData: Record<"id" | "en", ProjectItem[]> = {
       demoUrl: "https://youtu.be/BrQjxDMiyUM?si=FfNFlrkYqdE4SUhN",
     },
     {
-      num: "06",
+      num: "07",
       category: "data",
       meta: "Data Mining · 2026",
       title: "Employee Job Satisfaction Predictive Modeling",
