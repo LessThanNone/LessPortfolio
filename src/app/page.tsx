@@ -117,7 +117,6 @@ const projectsData: Record<"id" | "en", ProjectItem[]> = {
         "Membangun aplikasi mobile yang menyatukan seluruh layanan asuransi dalam satu alur praktis, mulai dari pemilihan dan pembelian polis, pengecekan detail status polis, hingga pembayaran premi secara aman. Pengguna juga dapat mengajukan klaim dengan mengunggah dokumen langsung dari ponsel serta memantau progresnya.",
       tags: ["Flutter", "Dart", "Express.js", "MongoDB", "REST API"],
       link: "https://github.com/kaminglo/learra",
-      demoUrl: "https://youtu.be/BrQjxDMiyUM?si=FfNFlrkYqdE4SUhN",
     },
     {
       num: "07",
@@ -230,7 +229,6 @@ const projectsData: Record<"id" | "en", ProjectItem[]> = {
         "Created an intuitive mobile experience streamlining the entire insurance lifecycle: digital policy browsing and onboarding, secure premium payment gateways, and direct document-photo claim filing with live status tracking.",
       tags: ["Flutter", "Dart", "Express.js", "MongoDB", "REST API"],
       link: "https://github.com/kaminglo/learra",
-      demoUrl: "https://youtu.be/BrQjxDMiyUM?si=FfNFlrkYqdE4SUhN",
     },
     {
       num: "07",
